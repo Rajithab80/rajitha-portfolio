@@ -7,7 +7,7 @@ const projects = [
 
     technologies: ["CNN", "Python", "Flask", "OpenCV", "TensorFlow"],
 
-    image: "/images/currency.png",
+    image: `${import.meta.env.BASE_URL}images/currency.png`,
 
     github: "https://github.com/Rajithab80/CURRENCY_DETECTION",
 
@@ -28,7 +28,7 @@ const projects = [
       "Responsive Design",
     ],
 
-    image: "/images/tapy-food.png",
+    image: `${import.meta.env.BASE_URL}images/tapy-food.png`,
 
     github: "https://github.com/Rajithab80/TAPY-FOOD",
 
