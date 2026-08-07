@@ -1,0 +1,140 @@
+.skills {
+  padding: 70px 8%;
+  background: #020617;
+  color: white;
+}
+
+.skills h2 {
+  text-align: center;
+  font-size: 45px;
+  margin: 0 0 45px;
+}
+
+.skills h2 span {
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.skill-box,
+.tool-box {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+
+  padding: 30px;
+
+  border-radius: 25px;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.skill-box:hover,
+.tool-box:hover {
+  transform: translateY(-5px);
+  border-color: rgba(56, 189, 248, 0.5);
+}
+
+.skill-box h3,
+.tool-box h3 {
+  font-size: 25px;
+  margin: 0 0 25px;
+}
+
+.skill-item {
+  margin-bottom: 20px;
+}
+
+.skill-title {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #cbd5e1;
+}
+
+.skill-bar {
+  height: 9px;
+  background: #1e293b;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.skill-progress {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #38bdf8, #9333ea);
+  animation: load 1.5s ease;
+}
+
+@keyframes load {
+  from {
+    width: 0;
+  }
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tools span {
+  padding: 10px 17px;
+
+  border-radius: 25px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  color: #cbd5e1;
+
+  transition: 0.3s;
+}
+
+.tools span:hover {
+  transform: translateY(-4px);
+  color: white;
+  border-color: #38bdf8;
+}
+
+@media (max-width: 900px) {
+  .skills {
+    padding: 60px 6%;
+  }
+
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  .skills h2 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 500px) {
+  .skills {
+    padding: 50px 5%;
+  }
+
+  .skills h2 {
+    font-size: 32px;
+  }
+
+  .skill-box,
+  .tool-box {
+    padding: 22px;
+  }
+}

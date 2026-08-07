@@ -1,0 +1,91 @@
+.techstack {
+  padding: 100px 10%;
+  background: #020617;
+  color: white;
+}
+
+.techstack h2 {
+  text-align: center;
+  font-size: 45px;
+  margin-bottom: 60px;
+}
+
+.techstack h2 span {
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.tech-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.tech-card {
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(20px);
+
+  border-radius: 25px;
+
+  padding: 30px;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  transition: 0.3s;
+}
+
+.tech-card:hover {
+  transform: translateY(-8px);
+
+  border-color: #38bdf8;
+}
+
+.tech-card h3 {
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.tech-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tech-item {
+  width: 110px;
+  height: 110px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+
+.tech-item:hover {
+  transform: scale(1.08);
+}
+
+.tech-icon {
+  font-size: 35px;
+  color: #38bdf8;
+}
+
+.tech-item p {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+@media (max-width: 900px) {
+  .tech-container {
+    grid-template-columns: 1fr;
+  }
+}

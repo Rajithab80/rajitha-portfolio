@@ -1,0 +1,46 @@
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  background: #05070d;
+  overflow: hidden;
+}
+
+.grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+}
+
+.blob1 {
+  width: 400px;
+  height: 400px;
+  background: #5b8cff55;
+  top: -100px;
+  left: -100px;
+}
+
+.blob2 {
+  width: 350px;
+  height: 350px;
+  background: #7a5cfa55;
+  right: -100px;
+  bottom: -100px;
+}
+
+.blob3 {
+  width: 300px;
+  height: 300px;
+  background: #00d4ff33;
+  top: 40%;
+  left: 45%;
+}
